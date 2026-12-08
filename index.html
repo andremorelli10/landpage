@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu site</title>
+    <link href="style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header__container">
+            <a class="logo" href="#" aria-label="Fitness - página inicial">
+                <span class="logo__mark" aria-hidden="true">F</span>
+            </a>
+
+            <a class="download-button" href="#download">Baixar app</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero__container">
+                <div class="hero__headline">
+                    <h1 id="hero-title">O app perfeito para acompanhar sua vida fitness.</h1>
+                </div>
+
+                <div class="hero__phone">
+                    <img src="images/print_1.png" alt="Tela principal do aplicativo fitness">
+                </div>
+
+                <ul class="hero__benefits" aria-label="Principais benefícios">
+                    <li><span aria-hidden="true">❤️</span> Saúde</li>
+                    <li><span aria-hidden="true">🏃</span> Exercício</li>
+                    <li><span aria-hidden="true">🤷‍♂️</span> Amigos</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="features" aria-label="Funcionalidades">
+            <div class="features__container">
+                <article class="feature">
+                    <div class="feature__image">
+                        <img src="images/print_2.png" alt="Tela de contagem de calorias">
+                    </div>
+                    <div class="feature__text">
+                        <h2>Contagem de calorias</h2>
+                        <p>Registre suas refeições e acompanhe a quantidade de calorias consumidas ao longo do dia.</p>
+                        <p>Visualize rapidamente o equilíbrio entre o que você come e os seus objetivos de saúde e bem-estar.</p>
+                        <p>Com o histórico organizado, fica mais fácil criar hábitos alimentares conscientes e manter a consistência.</p>
+                    </div>
+                </article>
+
+                <article class="feature feature--reverse">
+                    <div class="feature__image">
+                        <img src="images/print_3.png" alt="Tela de exercícios específicos">
+                    </div>
+                    <div class="feature__text">
+                        <h2>Exercícios para cada objetivo</h2>
+                        <p>Organize treinos de corrida, musculação e outras atividades de acordo com o seu nível e objetivo.</p>
+                        <p>Acompanhe a duração, o desempenho e a evolução de cada exercício em uma experiência simples e prática.</p>
+                        <p>Encontre mais motivação para variar os treinos e transformar a atividade física em uma rotina sustentável.</p>
+                    </div>
+                </article>
+
+                <article class="feature">
+                    <div class="feature__image">
+                        <img src="images/print_4.png" alt="Tela de compartilhamento com amigos">
+                    </div>
+                    <div class="feature__text">
+                        <h2>Compartilhe sua evolução</h2>
+                        <p>Conecte-se com amigos e acompanhe as conquistas que tornam a jornada fitness mais significativa.</p>
+                        <p>Compartilhe resultados e desafios para celebrar os progressos alcançados e incentivar outras pessoas.</p>
+                        <p>Com apoio coletivo, o acompanhamento diário ganha mais motivação e ajuda você a manter o foco.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta" id="download" aria-label="Baixar aplicativo">
+            <div class="cta__container">
+                <a class="cta__button" href="#">Baixar app</a>
+                <p>Totalmente gratuito</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Todos os direitos reservados</p>
+    </footer>
+
+</body>
+
+</html>
